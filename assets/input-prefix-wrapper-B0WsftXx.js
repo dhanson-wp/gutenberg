@@ -1,0 +1,1 @@
+import{c as r,u as t}from"./use-context-system-DDQXIog9.js";import{P as e}from"./input-base-DMVmXkhc.js";import{c as o}from"./iframe-CRXcAPG1.js";var s=r((function UnconnectedInputControlPrefixWrapper(r,s){const n=t(r,"InputControlPrefixWrapper");return o.jsx(e,{...n,isPrefix:!0,ref:s})}),"InputControlPrefixWrapper"),n=s;export{s as I,n as i};

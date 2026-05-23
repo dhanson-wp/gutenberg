@@ -1,0 +1,1 @@
+import{c as s}from"./iframe-CRXcAPG1.js";import{S as r,P as o}from"./index-BUUW1r9i.js";var a=s.jsx(r,{xmlns:"http://www.w3.org/2000/svg",viewBox:"0 0 24 24",children:s.jsx(o,{d:"M4 4H5.5V20H4V4ZM7 10L17 10V14L7 14V10ZM20 4H18.5V20H20V4Z"})});export{a as j};
